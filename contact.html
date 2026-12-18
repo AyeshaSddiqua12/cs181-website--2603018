@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Cozy Loops</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500&amp;family=Nunito:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header>
+    <a id="logo" href="index.html">Cozy Loops</a>
+    <button type="button" id="menu-btn">Menu</button>
+    <button type="button" id="theme-btn">Dark mode</button>
+    <nav id="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h1>Contact us</h1>
+      <p>Tell us what you would like us to make.</p>
+      <form id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+        <label for="product">Product type</label>
+        <select id="product" required>
+          <option value="">Choose one</option>
+          <option>Bag</option>
+          <option>Hair accessory</option>
+          <option>Keychain</option>
+          <option>Home piece</option>
+        </select>
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" required></textarea>
+        <button type="submit">Send message</button>
+        <p id="form-message" role="alert"></p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; <span id="year"></span> Cozy Loops. Handmade crochet.</p>
+  </footer>
+</body>
+</html>
