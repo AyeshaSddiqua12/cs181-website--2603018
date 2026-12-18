@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Cozy Loops</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500&amp;family=Nunito:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header>
+    <a id="logo" href="index.html">Cozy Loops</a>
+    <button type="button" id="menu-btn">Menu</button>
+    <button type="button" id="theme-btn">Dark mode</button>
+    <nav id="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h1>Our collections</h1>
+      <label for="search">Search products</label>
+      <input type="search" id="search">
+      <div class="filters">
+        <button type="button" class="filter" data-category="All">All</button>
+        <button type="button" class="filter" data-category="Bags">Bags</button>
+        <button type="button" class="filter" data-category="Hair">Hair</button>
+        <button type="button" class="filter" data-category="Keychains">Keychains</button>
+        <button type="button" class="filter" data-category="Home">Home</button>
+      </div>
+      <p id="status" role="status">Loading products.</p>
+      <div id="gallery"></div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; <span id="year"></span> Cozy Loops. Handmade crochet.</p>
+  </footer>
+</body>
+</html>
