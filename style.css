@@ -155,3 +155,12 @@ button {
 button:hover {
   transform: translateY(-2px);
 }
+/* Footer Styling */
+footer {
+  background: var(--card);
+  border-top: 2px dashed var(--line);
+  color: var(--text);
+  margin-top: 30px;
+  padding: 20px;
+  text-align: center;
+}
